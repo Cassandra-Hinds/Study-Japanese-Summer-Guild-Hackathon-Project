@@ -1,0 +1,190 @@
+body {
+    background-color: #ccc1ff;
+    margin: 50px;
+}
+
+h1, h2, h3{
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+h2, h3{
+    text-align: center;
+}
+img{
+    margin-top: 40px;
+    width: 30%;
+   border-radius: 10px;
+
+}
+img:hover{
+    transform: scale(1.05);
+}
+p{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(12, 80px);
+    gap: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+  
+    padding: 20px;
+   
+}
+
+.grid-item {
+    background-color: #ffeafe;
+    color: #553c8b;
+    border: 1px solid #cccccc6e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 15px;
+}
+/* .bar_and_button{
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+} */
+.shrink-search-bar{
+   
+   width: 50%;
+}
+
+.shrink-dropdown-bar{
+    width: 60%;
+}
+.grid-item:hover {
+    background-color: #ffeafebb;
+}
+.romaji {
+    font-size: 14px;
+    margin: 0;
+    color: #9ea9f0;
+}
+
+.image-container{
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: center;
+}
+.confusion-form{
+    margin-top: 80px;
+}
+
+.about-title{
+    text-align: center;
+}
+
+.my-navbar .navbar-brand,
+.my-navbar {
+  color: #ccc1ff !important; /* Change text color */
+}
+
+.floatingSelectGrid{
+    margin-bottom: 10px;
+}
+.confusion-form{
+    margin-bottom: 200px;
+}
+.button{
+    margin-top: 10px;
+    margin-left: 404px;
+    margin-bottom: 80px;
+    border-radius: 25px;
+    padding: 5px 20px 5px 20px;
+    font-weight: 500;
+    background-color: #ffeafe;
+    color: #553c8b;
+}
+.button:hover{
+    background-color: #553c8b;
+    color: #ffeafe;
+}
+.button-container{
+    margin-left: 100px;
+    margin-right: 0px;
+    display: flex;
+    justify-content: flex-end;
+  
+}
+
+/* .dictionary-button{
+    margin-left: 100px;
+    margin-right: 0px;
+} */
+.list-group-item{
+    
+    border-radius: 5px;
+    margin-bottom: 10px;
+
+}
+.image-spacing{
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.center-img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom:40px;
+    width: 50%;
+}
+.shrink-home-img{
+    width: 20%;
+    margin-bottom: 40px;
+}
+#home_title{
+    text-align: center;
+    margin-top: 90px;
+    margin-bottom: 40px;
+ 
+    
+}
+
+#home-sub_jap-title{
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+#home_sub-rom_title{
+    margin-top: 20px;
+}
+#floatingTextarea2::placeholder {
+    color: #553c8b;
+
+}
+
+#small-characters_comparison{
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 80px);
+}
+#combined-y-col{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(12, 80px);
+}
+#combined-small-katakana{
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 80px);
+}
+#particles{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 80px);
+}
+#little-tsu{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 80px);
+}
+#heading{
+    color: #553c8b;
+}
+#question{
+    color:#553c8b;
+}
